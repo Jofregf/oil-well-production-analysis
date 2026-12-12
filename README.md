@@ -387,7 +387,7 @@ Wells were then ranked based on EUR to identify top and low performers.
 Wells were classified into performance tiers using quantiles:
 
 - **Top** → highest EUR wells  
-- **Mid** → متوسط performers  
+- **Mid** → mid performers  
 - **Low** → lowest EUR wells  
 
 This segmentation is useful for prioritization and decision-making.
