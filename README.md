@@ -559,4 +559,4 @@ This project reflects common workflows in the **oil & gas industry**, where decl
 
 The project demonstrates the ability to bridge **data analysis, mathematical modeling, and business interpretation**, delivering insights that are both technically sound and operationally relevant.
 
-[Steamlit](https://oil-well-appuction-analysis-dashboard.streamlit.app/)
+[Steamlit](https://oil-well-app-analysis-dashboard.streamlit.app/)
